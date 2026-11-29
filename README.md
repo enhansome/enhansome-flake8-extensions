@@ -71,7 +71,7 @@ Extensions for finding stylistic issues and enforcing consistent codestyle.
 * [flake8-clean-block](https://github.com/cyyc1/flake8-clean-block) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2022-10-08 - Plugin to enforce a blank line after if/for/while/with/try blocks.
 * [flake8-datetime-utcnow-plugin](https://github.com/expobrain/flake8-datetime-utcnow-plugin) ⭐ 3 | 🐛 2 | 🌐 Python | 📅 2026-01-01 -  Plugin to warn the developer of the usage of `datetime.utcnow()`.
 * [flake8-indent-in-def](https://github.com/cyyc1/flake8-indent-in-def) ⭐ 1 | 🐛 1 | 🌐 Python | 📅 2022-10-08 - Plugin to enforce 8-space indentation in function and class definitions.
-* [flake8-all-not-strings](https://github.com/ggupta2005/flake8-all-not-strings) ⭐ 0 | 🐛 3 | 🌐 Python | 📅 2026-11-28 - Checks that if modules under `__all__` are defined as strings.
+* [flake8-all-not-strings](https://github.com/ggupta2005/flake8-all-not-strings) ⭐ 0 | 🐛 2 | 🌐 Python | 📅 2026-11-28 - Checks that if modules under `__all__` are defined as strings.
 * [flake8-multiline-containers](https://github.com/jsfehler/flake8-multiline-containers) - Plugin to ensure a consistent format for multiline containers.
 
 <!--lint ignore awesome-spell-check-->
@@ -98,7 +98,7 @@ Extensions banning specific Python features.
 * [flake8-no-pep420](https://github.com/adamchainz/flake8-no-pep420) ⭐ 30 | 🐛 2 | 🌐 Python | 📅 2026-11-04 - Report implicit namespace packages.
 * [flake8-match](https://github.com/asottile/flake8-match) ⚠️ Archived - Report `match` statement.
 * [flake8-no-implicit-concat](https://github.com/10sr/flake8-no-implicit-concat) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2026-11-16 - Report implicit string concatenation.
-* [flake8-pep3101](https://github.com/gforcada/flake8-pep3101) ⭐ 14 | 🐛 3 | 🌐 Python | 📅 2026-11-01 - Report `%`-formatting.
+* [flake8-pep3101](https://github.com/gforcada/flake8-pep3101) ⭐ 14 | 🐛 4 | 🌐 Python | 📅 2026-11-28 - Report `%`-formatting.
 * [flake8-printf-formatting](https://github.com/atugushev/flake8-printf-formatting) ⭐ 11 | 🐛 4 | 🌐 Python | 📅 2021-10-12 - Report `%`-formatting.
 * [flake8-forbidden-func](https://github.com/tripcher/flake8-forbidden-func) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2022-11-09 - Forbid some functions in some modules.
 * [flake8-logging-format](https://github.com/globality-corp/flake8-logging-format) - Report string formatting inside logging.
@@ -109,7 +109,7 @@ Extensions banning specific Python features.
 Extensions for checking names of variables, functions, etc.
 
 * [pep8-naming](https://github.com/PyCQA/pep8-naming) ⭐ 534 | 🐛 21 | 🌐 Python | 📅 2026-11-07 - Check the PEP-8 naming conventions.
-* [flake8-builtins](https://github.com/gforcada/flake8-builtins) ⭐ 118 | 🐛 5 | 🌐 Python | 📅 2026-11-27 - Check for Python builtins being used as variables or parameters.
+* [flake8-builtins](https://github.com/gforcada/flake8-builtins) ⭐ 118 | 🐛 4 | 🌐 Python | 📅 2026-11-28 - Check for Python builtins being used as variables or parameters.
 * [flake8-variables-names](https://github.com/best-doctor/flake8-variables-names) ⭐ 54 | 🐛 5 | 🌐 Python | 📅 2024-06-28 - Extension that helps to make more readable variables names.
 * [flake8-functions-names](https://github.com/Melevir/flake8-functions-names) ⭐ 28 | 🐛 9 | 🌐 Python | 📅 2023-03-13 - Validate functions names, decomposition and conformity with annotations.
 * [flake8-test-name](https://github.com/bagerard/flake8-test-name) ⭐ 6 | 🐛 3 | 🌐 Python | 📅 2026-10-11 - Checks that test functions names follow a given convention.
@@ -237,10 +237,10 @@ Extensions for running flake8 not only on Python files.
 
 Wrappers around other tools making it possible to use them with flake8.
 
-* [flake8-isort](https://github.com/gforcada/flake8-isort) ⭐ 188 | 🐛 1 | 🌐 Python | 📅 2026-11-02 - Wrapper around [isort](https://github.com/PyCQA/isort) ⭐ 6,967 | 🐛 107 | 🌐 Python | 📅 2026-11-25.
-* [flake8-black](https://github.com/peterjc/flake8-black) ⭐ 167 | 🐛 3 | 🌐 Python | 📅 2026-11-16 - Wrapper around [black](https://github.com/psf/black) ⭐ 42,224 | 🐛 281 | 🌐 Python | 📅 2026-11-27.
+* [flake8-isort](https://github.com/gforcada/flake8-isort) ⭐ 188 | 🐛 1 | 🌐 Python | 📅 2026-11-02 - Wrapper around [isort](https://github.com/PyCQA/isort) ⭐ 6,968 | 🐛 109 | 🌐 Python | 📅 2026-11-25.
+* [flake8-black](https://github.com/peterjc/flake8-black) ⭐ 167 | 🐛 3 | 🌐 Python | 📅 2026-11-16 - Wrapper around [black](https://github.com/psf/black) ⭐ 42,228 | 🐛 286 | 🌐 Python | 📅 2026-11-27.
 * [flake8-bandit](https://github.com/tylerwince/flake8-bandit) ⭐ 116 | 🐛 14 | 🌐 Python | 📅 2026-09-07 - Wrapper around [bandit](https://github.com/PyCQA/bandit) ⭐ 8,409 | 🐛 269 | 🌐 Python | 📅 2026-11-09.
-* [flake8-pylint](https://github.com/orsinium-labs/flake8-pylint) ⭐ 9 | 🐛 0 | 🌐 Python | 📅 2023-10-07 - Wrapper around [pylint](https://github.com/pylint-dev/pylint) ⭐ 5,749 | 🐛 1,074 | 🌐 Python | 📅 2026-11-27.
+* [flake8-pylint](https://github.com/orsinium-labs/flake8-pylint) ⭐ 9 | 🐛 0 | 🌐 Python | 📅 2023-10-07 - Wrapper around [pylint](https://github.com/pylint-dev/pylint) ⭐ 5,749 | 🐛 1,078 | 🌐 Python | 📅 2026-11-27.
 
 ## Formatters
 
@@ -257,4 +257,4 @@ Extensions for formatting flake8 output.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
